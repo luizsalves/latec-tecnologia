@@ -55,6 +55,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.latecsolucoes.com.br/certidoes</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.latecsolucoes.com.br/politica-de-privacidade</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>

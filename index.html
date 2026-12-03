@@ -73,6 +73,8 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,84px)}
 .wa-float:hover{transform:scale(1.08);box-shadow:0 14px 32px -8px rgba(16,33,63,0.55);color:#FFFFFF}
 .wa-float:focus-visible{outline:3px solid #2457E6;outline-offset:3px}
 @media (max-width:760px){.wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:54px;height:54px}}
+/* Telas médias: links do menu mais juntos, para os sete itens caberem sem quebrar mais uma linha */
+@media (min-width:761px) and (max-width:1200px){.hdr-nav .navlink{padding:10px 7px !important;font-size:13px}}
 /* Menu do celular: botão "hambúrguer" que abre a lista de links */
 .menu-btn{display:none}
 .nav-cta{display:none !important}
@@ -119,6 +121,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,84px)}
 <a class="navlink" href="#agentes" style="text-decoration: none; color: #10213F; padding: 10px 12px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Agentes</a>
 <a class="navlink" href="#solucoes" style="text-decoration: none; color: #10213F; padding: 10px 12px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Soluções</a>
 <a class="navlink" href="#clientes" style="text-decoration: none; color: #10213F; padding: 10px 12px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Clientes</a>
+<a class="navlink" href="/certidoes/" style="text-decoration: none; color: #10213F; padding: 10px 12px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Certidões</a>
 <a class="navlink" href="#agendar" style="text-decoration: none; color: #10213F; padding: 10px 12px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Contato</a>
 <a class="nav-cta" href="#agendar">Falar com especialista</a>
 </nav>
@@ -514,6 +517,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--hdr,84px)}
 <div style="display: flex; flex-direction: column; gap: 10px; flex: 1 1 220px">
 <span style="font-weight: 700; color: #FFFFFF">Institucional</span>
 <a href="https://www.latecsolucoes.com.br/politica-de-privacidade" style="color: #8BDDF8">Política de privacidade</a>
+<a href="/certidoes/" style="color: #8BDDF8">Certidões</a>
 <span>CNPJ 55.424.054/0001-76</span>
 <span>© 2026 Latec Soluções</span>
 </div>

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certidões | Latec</title>
+<meta name="description" content="Certidões vigentes da Latec Tecnologia Contábil: regularidade federal, FGTS, trabalhista, estadual e municipal, com o documento para baixar e conferir.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.latecsolucoes.com.br/certidoes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;background:#FFFFFF;color:#16233D;font-family:Manrope,system-ui,sans-serif;font-size:16px;line-height:1.6}
+[hidden]{display:none !important}
+a{color:#2457E6}
+header{border-bottom:1px solid #E6EBF4;background:#FFFFFF}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-name{display:flex;flex-direction:column;line-height:1}
+.brand-name b{font-family:Sora,sans-serif;font-weight:800;font-size:22px;letter-spacing:.03em;color:#1F2978}
+.brand-name small{font-size:10px;font-weight:700;letter-spacing:.16em;color:#4A5D80;margin-top:4px}
+.back{font-size:14px;font-weight:600;text-decoration:none}
+main.wrap{padding:56px 20px 72px}
+.eyebrow{display:block;font-size:12px;font-weight:800;letter-spacing:.16em;color:#2457E6;margin:0 0 10px}
+h1{font-family:Sora,sans-serif;font-weight:800;font-size:36px;line-height:1.2;letter-spacing:-.02em;color:#10213F;margin:0 0 10px}
+.lead{font-size:17px;color:#5B6B86;margin:0}
+.empresa{font-size:14px;color:#5B6B86;margin:6px 0 0}
+.filtro{display:inline-flex;align-items:center;gap:10px;margin:26px 0 0;font-size:15px;color:#16233D;cursor:pointer;min-height:44px}
+.filtro input{width:18px;height:18px;margin:0;accent-color:#2457E6;cursor:pointer}
+.conta{font-size:13px;color:#5B6B86;margin:26px 0 10px}
+.quadro{border:1px solid #E3E8F2;border-radius:16px;overflow:hidden;background:#FFFFFF;box-shadow:0 30px 60px -50px rgba(16,33,63,0.45)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+thead th{background:#F5F7FB;color:#5B6B86;font-size:13px;font-weight:700;text-align:left;padding:14px 16px;white-space:nowrap}
+thead th:last-child{text-align:right}
+tbody td,tbody th{padding:14px 16px;border-top:1px solid #E6EBF4;text-align:left;vertical-align:middle}
+tbody tr:hover{background:#FAFBFE}
+.tipo{color:#2457E6;font-weight:600;white-space:nowrap}
+.nome{font-weight:700;color:#10213F}
+.data{color:#5B6B86;white-space:nowrap;font-variant-numeric:tabular-nums}
+.arq{text-align:right}
+.selo{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+.selo.ok{background:#E3F6EC;color:#0B6B3A}
+.selo.venc{background:#FDECEC;color:#B42318}
+.baixar{display:inline-flex;align-items:center;gap:8px;min-height:40px;box-sizing:border-box;padding:8px 16px;border-radius:999px;border:1.5px solid #D5DDEB;background:#FFFFFF;color:#10213F;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap;transition:border-color .2s ease,color .2s ease}
+.baixar:hover{border-color:#2457E6;color:#2457E6}
+.baixar:focus-visible,.filtro input:focus-visible{outline:3px solid #2457E6;outline-offset:2px}
+tr.vencida .nome,tr.vencida .tipo{color:#5B6B86}
+.vazio{padding:28px 20px;text-align:center;color:#5B6B86;font-size:15px}
+.ajuda{font-size:14px;color:#5B6B86;margin:18px 0 0}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{background:#10213F;color:#C6D2EA;font-size:14px}
+footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:8px 24px}
+footer a{color:#8BDDF8}
+/* Celular: cada certidão vira um cartão */
+@media (max-width:760px){
+main.wrap{padding:32px 20px 48px}
+h1{font-size:28px}
+.quadro{border:0;border-radius:0;box-shadow:none;overflow:visible}
+table,tbody{display:block}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+tbody tr{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"tipo status" "nome nome" "de ate" "arq arq";gap:10px 12px;border:1px solid #E3E8F2;border-radius:14px;padding:16px;margin:0 0 12px;background:#FFFFFF}
+tbody tr:hover{background:#FFFFFF}
+tbody td,tbody th{display:block;padding:0;border:0}
+.tipo{grid-area:tipo;font-size:13px;white-space:normal}
+.status{grid-area:status;text-align:right}
+.nome{grid-area:nome;font-size:16px;line-height:1.35}
+.de{grid-area:de}
+.ate{grid-area:ate}
+.data::before{content:attr(data-rotulo);display:block;font-size:12px;font-weight:700;color:#8A97AE}
+.arq{grid-area:arq;text-align:left}
+.baixar{width:100%;justify-content:center;min-height:46px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap hdr">
+<a class="brand" href="/" aria-label="Latec Tecnologia Contábil, página inicial">
+<svg width="42" height="32" viewBox="0 0 44 34" aria-hidden="true"><path d="M2 2h14l12 15-12 15H2l12-15z" fill="#F59A45"></path><path d="M16 2h14l12 15-12 15H16l12-15z" fill="#3EC6F2"></path></svg>
+<span class="brand-name"><b>LATEC</b><small>TECNOLOGIA CONTÁBIL</small></span>
+</a>
+<a class="back" href="/">Voltar ao site</a>
+</div>
+</header>
+
+<main class="wrap">
+<span class="eyebrow">CERTIDÕES</span>
+<h1>Certidões vigentes</h1>
+<p class="lead">Clique em baixar para conferir o documento.</p>
+<p class="empresa">LATEC CONSULTORIA E SOLUCOES EM B.I. LTDA · CNPJ 55.424.054/0001-76</p>
+
+<label class="filtro" id="filtro" hidden><input type="checkbox" id="ver-vencidas"> Exibir certidões vencidas</label>
+
+<p class="conta" id="conta" aria-live="polite"></p>
+
+<div class="quadro">
+<table>
+<caption class="so-leitor">Certidões da Latec, com validade, situação e arquivo para baixar</caption>
+<thead>
+<tr><th scope="col">Tipo</th><th scope="col">Certidão</th><th scope="col">Válida de</th><th scope="col">até</th><th scope="col">Status</th><th scope="col">Arquivo</th></tr>
+</thead>
+<tbody id="linhas"></tbody>
+</table>
+<p class="vazio" id="vazio" hidden>Nenhuma certidão publicada no momento.</p>
+<noscript><p class="vazio">Ative o JavaScript do navegador para ver a lista de certidões.</p></noscript>
+</div>
+
+<p class="ajuda">Precisa de outro documento? Fale com a gente pelo e-mail <a href="mailto:luiz@latecsolucoes.com.br">luiz@latecsolucoes.com.br</a> ou pelo WhatsApp <a href="https://wa.me/5519999106426">(19) 99910-6426</a>.</p>
+</main>
+
+<footer>
+<div class="wrap">
+<span>LATEC CONSULTORIA E SOLUCOES EM B.I. LTDA</span>
+<span>CNPJ 55.424.054/0001-76</span>
+<span>Campinas – SP</span>
+<a href="mailto:luiz@latecsolucoes.com.br">luiz@latecsolucoes.com.br</a>
+<a href="/politica-de-privacidade">Política de privacidade</a>
+<a href="/">latecsolucoes.com.br</a>
+</div>
+</footer>
+
+<script>
+/* ===== CERTIDÕES DA LATEC =====
+   Para atualizar: coloque o PDF na pasta certidoes/arquivos/ e preencha a linha da certidão.
+     tipo      -> grupo mostrado na primeira coluna
+     nome      -> nome da certidão
+     validaDe  -> data de emissão, no formato dd/mm/aaaa
+     validaAte -> data de vencimento, no formato dd/mm/aaaa (deixe "" se não vence)
+     arquivo   -> nome do PDF dentro de certidoes/arquivos/ (ex.: "crf-fgts-2026-12.pdf")
+   Só aparece no site a certidão que tem arquivo. Passou da data de vencimento, ela sai da lista
+   sozinha e fica só em "Exibir certidões vencidas".
+   Dê um nome novo ao PDF a cada renovação (com mês e ano), para o navegador não mostrar o antigo. */
+var CERTIDOES = [
+  { tipo: "Certidões Federais",   nome: "Certidão de Débitos Federais e Dívida Ativa da União", validaDe: "", validaAte: "", arquivo: "" },
+  { tipo: "Certidões Federais",   nome: "Certificado de Regularidade do FGTS (CRF)",            validaDe: "", validaAte: "", arquivo: "" },
+  { tipo: "Certidões Federais",   nome: "Certidão Negativa de Débitos Trabalhistas (CNDT)",     validaDe: "", validaAte: "", arquivo: "" },
+  { tipo: "Certidões Estaduais",  nome: "Certidão Negativa de Débitos Estaduais",               validaDe: "", validaAte: "", arquivo: "" },
+  { tipo: "Certidões Municipais", nome: "Certidão Negativa de Débitos Municipais",              validaDe: "", validaAte: "", arquivo: "" },
+  { tipo: "Certidões Municipais", nome: "Alvará de Funcionamento",                              validaDe: "", validaAte: "", arquivo: "" }
+];
+
+(function () {
+  var PASTA = "/certidoes/arquivos/";
+  var IC_OK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 4.5-5"></path></svg>';
+  var IC_VENC = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5v5M12 16.2v.3"></path></svg>';
+  var IC_BAIXAR = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5 4.5-4.5M5 19.5h14"></path></svg>';
+
+  // "dd/mm/aaaa" -> 20261109 (número que dá para comparar); null se a data não existir
+  function dataNum(txt) {
+    var m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(String(txt || "").trim());
+    if (!m) return null;
+    var dia = +m[1], mes = +m[2], ano = +m[3];
+    var d = new Date(Date.UTC(ano, mes - 1, dia));
+    if (d.getUTCFullYear() !== ano || d.getUTCMonth() !== mes - 1 || d.getUTCDate() !== dia) return null;
+    return ano * 10000 + mes * 100 + dia;
+  }
+
+  // Hoje no horário de Brasília, no mesmo formato numérico
+  function hojeNum() {
+    var p = {};
+    new Intl.DateTimeFormat("en-US", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit" })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    return +p.year * 10000 + +p.month * 100 + +p.day;
+  }
+
+  var hoje = hojeNum();
+  var lista = [];
+  CERTIDOES.forEach(function (c) {
+    var arquivo = String(c.arquivo || "").trim();
+    if (!arquivo) return;                                   // ainda sem PDF: não publica
+    var de = String(c.validaDe || "").trim(), ate = String(c.validaAte || "").trim();
+    var nDe = dataNum(de), nAte = dataNum(ate);
+    if ((de && nDe === null) || (ate && nAte === null)) {   // data digitada errada: não publica
+      if (window.console) console.warn("Certidão com data inválida, não exibida:", c.nome);
+      return;
+    }
+    lista.push({ tipo: c.tipo || "", nome: c.nome || "", de: de, ate: ate, arquivo: arquivo, vencida: nAte !== null && nAte < hoje });
+  });
+
+  var corpo = document.getElementById("linhas");
+  var conta = document.getElementById("conta");
+  var vazio = document.getElementById("vazio");
+  var filtro = document.getElementById("filtro");
+  var caixa = document.getElementById("ver-vencidas");
+  var vigentes = lista.filter(function (c) { return !c.vencida; }).length;
+  var vencidas = lista.length - vigentes;
+
+  function celula(tag, classe, texto, rotulo) {
+    var el = document.createElement(tag);
+    el.className = classe;
+    if (rotulo) el.setAttribute("data-rotulo", rotulo);
+    if (texto !== undefined) el.textContent = texto;
+    return el;
+  }
+
+  function linha(c) {
+    var tr = document.createElement("tr");
+    if (c.vencida) tr.className = "vencida";
+    tr.appendChild(celula("td", "tipo", c.tipo));
+    var nome = celula("th", "nome", c.nome);
+    nome.setAttribute("scope", "row");
+    tr.appendChild(nome);
+    tr.appendChild(celula("td", "data de", c.de || "—", "Válida de"));
+    tr.appendChild(celula("td", "data ate", c.ate || "Sem vencimento", "até"));
+    var st = celula("td", "status");
+    var selo = document.createElement("span");
+    selo.className = "selo " + (c.vencida ? "venc" : "ok");
+    selo.innerHTML = (c.vencida ? IC_VENC : IC_OK) + (c.vencida ? "Vencida" : "Válida");
+    st.appendChild(selo);
+    tr.appendChild(st);
+    var arq = celula("td", "arq");
+    var a = document.createElement("a");
+    a.className = "baixar";
+    a.href = PASTA + encodeURIComponent(c.arquivo);
+    a.setAttribute("download", "");
+    a.setAttribute("aria-label", "Baixar " + c.nome);
+    a.innerHTML = IC_BAIXAR + "Baixar";
+    arq.appendChild(a);
+    tr.appendChild(arq);
+    return tr;
+  }
+
+  function plural(n, um, varios) { return n + " " + (n === 1 ? um : varios); }
+
+  function desenhar() {
+    var mostrarVencidas = caixa.checked;
+    var visiveis = lista.filter(function (c) { return mostrarVencidas || !c.vencida; });
+    corpo.textContent = "";
+    visiveis.forEach(function (c) { corpo.appendChild(linha(c)); });
+    vazio.hidden = visiveis.length > 0;
+    if (!lista.length) { conta.textContent = ""; return; }
+    var txt = plural(vigentes, "certidão vigente", "certidões vigentes");
+    if (mostrarVencidas && vencidas) txt += " · " + plural(vencidas, "vencida", "vencidas");
+    conta.textContent = txt;
+    if (!visiveis.length) vazio.textContent = "Nenhuma certidão vigente no momento.";
+  }
+
+  filtro.hidden = vencidas === 0;                           // sem vencidas, a caixa não tem o que mostrar
+  caixa.addEventListener("change", desenhar);
+  desenhar();
+})();
+</script>
+</body>
+</html>
